@@ -27,7 +27,7 @@ Tthe sloppiness of the hill is high at the top, one single slip, and you are don
 
 What Does Gradient Descent Actually Mean
 
-https://www.analyticsvidhya.com/blog/2020/10/what-does-gradient-descent-actually-mean/Links to an external site.
+https://www.analyticsvidhya.com/blog/2020/10/what-does-gradient-descent-actually-mean/  Links to an external site.
 Gradient Descent Algorithm and Its Variants
 
 https://towardsdatascience.com/gradient-descent-algorithm-and-its-variants-10f652806a3Links to an external site.
